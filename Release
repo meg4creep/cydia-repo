@@ -1,0 +1,23 @@
+Architectures: iphoneos-arm
+Codename: stable
+Date: Tue, 08 Dec 2026 10:58:29 +0000
+Description: Packages for jailbroken iOS
+Label: meg4creep Cydia Repository
+Origin: meg4creep
+Suite: stable
+MD5Sum:
+ 3beaf160b1e81aecff4b01b36fe46a58              637 Packages
+ eaf8c18fd83dd3ed04e8f74bb774cbb9              496 Packages.bz2
+ a05efd992ccc201f48e3599195031caf              446 Packages.gz
+SHA1:
+ b739b71b6656984739f94502f5da72858ffdf418              637 Packages
+ f341baa98dc59fa99595bef692e195e96d836c60              496 Packages.bz2
+ 4ab4d6859160116d511c8ff4a0be1030e78ec0b0              446 Packages.gz
+SHA256:
+ c3e84bf7efffb2bf301a243863fc75ef214d5999413d0db08b9173ee0bd335cc              637 Packages
+ 1e63aa52001d63d74f98050483bc52549136955d190d2d729491a17fc0c3c1cf              496 Packages.bz2
+ 831445984844b5ac9d53d58aad71ae3e9f8e100d813dae15174a393f9adf772a              446 Packages.gz
+SHA512:
+ 88261b486cfb5802161819edaa4f3ad31015fb69ac9d126abb83d3d18d2f0e6b45769720800e54a3e9b952e8318c62e3562a53a7f6c93259cadc09c132b67f32              637 Packages
+ eb348aa5b4ba32fd7ee541ce41fcffebf8d5e7eec8b131f60bb4128865e24429d9e3b9874d12e80ea7c75e7836b379141bfee974561f074a11316998524c1aa5              496 Packages.bz2
+ f42f0f2315c8f326a1b81ddc8357a60236847e336dbfb82dd82c5778d539e5f500668eeb45cefba16928b160a1a1363d0498a5a8aa91c5cf1694c4632bb099df              446 Packages.gz

@@ -1,0 +1,17 @@
+Package: org.creepcrypt.app
+Architecture: iphoneos-arm
+Version: 1.0.1
+Section: Tweaks
+Maintainer: CreepCrypt
+Installed-Size: 232
+Depends: firmware (>= 5.0), uikittools
+Filename: ./org.creepcrypt.app_1.0.1_iphoneos-arm.deb
+Size: 103262
+MD5sum: c7e5c57c00ab7263aab617c1b8995392
+SHA1: be0b0fdfc31ca0dec8242dd80ccc002e4f19ed79
+SHA256: 1d343866d552f121ef285367f9e1f0f29f8323004ac9da32b9048171ca0a41c6
+SHA512: 8dc5154a2acabeef00eb068b3db4d356b3e462fced0a2c42af93f503634b15d26c6e890a95a3ed5e4ed729e0d18ef10a44b8f51691d8075b33d6ceac1d0defd4
+Description: VeraCrypt hidden container and text editor for iOS 5.
+Name: CreepCrypt
+Author: CreepCrypt
+
